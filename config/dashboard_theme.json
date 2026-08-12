@@ -1,28 +1,28 @@
 {
     "settings": {
         "colors": {
-            "primary": "#FF0000"
+            "primary": "#1C6DEA"
         },
         "sidebar": {
-            "primary": "#FCFCFD",
-            "textColor": "#525866",
-            "textColorPrimary": "#1C6DEA"
+            "primary": "#0F172A",
+            "textColor": "#94A3B8",
+            "textColorPrimary": "#38BDF8"
         },
         "buttons": {
             "primary": {
-                "backgroundColor": "#1272f9",
+                "backgroundColor": "#1C6DEA",
                 "textColor": "#ffffff",
-                "hoverBackgroundColor": "#0860dd"
+                "hoverBackgroundColor": "#1557C0"
             },
             "secondary": {
-                "backgroundColor": "#f3f3f3",
-                "textColor": "#626168",
-                "hoverBackgroundColor": "#fcfcfd"
+                "backgroundColor": "#1E293B",
+                "textColor": "#F8FAFC",
+                "hoverBackgroundColor": "#334155"
             }
         }
     },
     "urls": {
-        "faviconUrl": "",
-        "logoUrl": ""
+        "faviconUrl": "https://cruziapay.com.br/favicon.ico",
+        "logoUrl": "https://cruziapay.com.br/logo.png"
     }
 }

@@ -1,28 +1,6 @@
-<p align="center">
-  <img src="./docs/imgs/hyperswitch-logo-dark.svg#gh-dark-mode-only" alt="Hyperswitch-Logo" width="40%" />
-  <img src="./docs/imgs/hyperswitch-logo-light.svg#gh-light-mode-only" alt="Hyperswitch-Logo" width="40%" />
-</p>
-
-<h1 align="center">Composable Open-Source Payments Infrastructure</h1>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/juspay/hyperswitch/main/docs/gifs/quickstart.gif" alt="Quickstart demo" />
-</p>
-
-
-<!-- @import "[TOC]" {cmd="toc" depthFrom=1 depthTo=6 orderedList=false} -->
-
-<p align="center">
-  <a href="https://github.com/juspay/hyperswitch/actions?query=workflow%3ACI+branch%3Amain">
-    <img src="https://github.com/juspay/hyperswitch/workflows/CI-push/badge.svg" />
-  </a>
-  <a href="https://github.com/juspay/hyperswitch/blob/main/LICENSE">
-    <img src="https://img.shields.io/github/license/juspay/hyperswitch" />
-  </a>
-  <a href="https://github.com/juspay/hyperswitch/blob/main/LICENSE">
-    <img src="https://img.shields.io/badge/Made_in-Rust-orange" />
-  </a>
-</p>
+<h1 align="center">CruziaPay Gateway Engine</h1>
+<p align="center"><b>Orquestrador de Pagamentos Cross-Border & PIX LATAM</b></p>
+<p align="center">Motor de alto desempenho integrado para liquidação de Pix no Brasil e conectores internacionais (Europa, Ásia e América Latina).</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/company/hyperswitch/">
